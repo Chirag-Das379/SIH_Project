@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Sikkim Tourism</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-left">
+            <img src="Logo.png" alt="Sikkim Tourism Logo" class="logo" />
+            <span class="site-title">SIKKIM EXPLORER</span>
+        </div>
+        <div class="navbar-right">
+            <a href="#documents" class="nav-item active">DOCUMENTS</a>
+            <a href="#architecture" class="nav-item">ARCHITECTURE</a>
+            <a href="#map" class="nav-item">MAP</a>
+            <a href="#market" class="nav-item">MARKET</a>
+        </div>
+    </nav>
+
+    <!-- Hero-section -->
+    <div class="hero">
+        <button class="arrow arrow-left">&#60;</button>
+
+        <div class="slide active">
+            <img src="hero2.png" alt="Monastery 1" />
+            <div class="slide-info">
+                <h2>Sikkim: Land of Mystical Peaks</h2>
+                <p>Explore Monasteries, Culture & Beyond</p>
+                <p>Elevation: 1,600 m<br>Founded: 1568<br>Significance: Buddhist Pilgrimage</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="hero3.png" alt="Monastery 2" />
+            <div class="slide-info">
+                <h2>Rumtek Monastery</h2>
+                <p>Founded: 1740s<br>Location: Gangtok, Sikkim<br>Significance: Seat of Kagyu lineage</p>
+            </div>
+        </div>
+
+        <!-- Add more slides -->
+
+        <button class="arrow arrow-right">&#62;</button>
+    </div>
+
+    <!-- Sliding side-bar -->
+    <div class="fixed-sidebar-btns">
+        <button class="sidebar-btn-small" title="Home"><i class="fa-solid fa-bars"></i></button>
+        <button class="sidebar-btn-small" title="AI">A.I</button>
+        <button class="sidebar-btn-small" title="Maps"><i class="fa-solid fa-map-location"></i></button>
+        <button class="sidebar-btn-small" title="Translator"><i class="fa-solid fa-language"></i></button>
+        <button class="sidebar-btn-small" title="Tourist-Help"><i class="fa-solid fa-phone"></i></button>
+        <button class="sidebar-btn-small" title="Emergency"><i class="fa-solid fa-hand-holding-medical"></i></button>
+    </div>
+
+    <main>
+        <!-- Pick Your Trail -->
+        <section class="trail-section">
+            <h2>Pick Your Trail - See Sikkim As Per Your Interest</h2>
+            <div class="button-row">
+                <div class="button-pill icon-flora">
+                    <img src="F & F.png" />
+                    <p>Flora & Fauna</p>
+                </div>
+                <div class="button-pill icon-heritage">
+                    <img src="Heritage.png" />
+                    <p>Heritage</p>
+                </div>
+                <div class="button-pill icon-religious">
+                    <img src="Culture.png" />
+                    <p>Culture</p>
+                </div>
+                <div class="button-pill icon-adventure">
+                    <img src="Advanture.png" />
+                    <p>Advanture</p>
+                </div>
+                <div class="button-pill icon-cuisine">
+                    <img src="Cusine.png" />
+                    <p>Food</p>
+                </div>
+                <div class="button-pill icon-niche">
+                    <img src="Niche.png" />
+                    <p>Niche Tour</p>
+                </div>
+            </div>
+        </section>
+        <!-- About Sikkim Section -->
+        <section class="about-section">
+            <div class="about-content">
+                <img src="About.png" alt="Scenic Sikkim" class="about-img" />
+                <div class="about-text">
+                    <h2>About Sikkim</h2>
+                    <p style="font-family: 'Great Vibes',cursive; font-size: 1.5em;">Sikkim is a land of mystical peaks,
+                        Tibetan culture, and stunning monasteries. Explore its
+                        traditions and breathtaking nature.Sikkim is also a model of eco-tourism and sustainable travel,
+                        making it a perfect destination for conscious explorers.Sikkim is a breathtaking blend of
+                        snow-capped peaks,
+                        lush valleys, ancient monasteries, and vibrant culture</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Monasteries Gallery -->
+        <section class="monastery-gallery">
+            <h2 style="color: #190cd4;">Explore Monasteries</h2>
+            <div class="card-grid">
+                <div class="monastery-card">
+                    <img src="monastery1.png" alt="Rumtek" />
+                    <h3>Rumtek Monastery</h3>
+                    <p>Founded 1740s · Kagyu lineage</p>
+                </div>
+                <div class="monastery-card">
+                    <img src="monastery2.png" alt="Pemayangtse" />
+                    <h3>Pemayangtse Monastery</h3>
+                    <p>Founded 1705 · Nyingma lineage</p>
+                </div>
+                <div class="monastery-card">
+                    <img src="monastery3.png" alt="Kartok" />
+                    <h3>Kartok Monastery</h3>
+                    <p>Early 17th Century·Nyingma lineage</p>
+                </div>
+                <div class="monastery-card">
+                    <img src="monastery4.png" alt="Dubdi" />
+                    <h3>Dubdi Monastery</h3>
+                    <p>Founded 1701 · Mindroling lineage</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Illustrated Map Section -->
+        <section class="travel-map-section">
+            <h2 style="color: #5ef1af">Travel Map</h2>
+            <img src="sikkim-map.png" alt="Sikkim Travel Map" class="map-img" />
+        </section>
+
+        <!-- Shop Highlights -->
+        <section class="shop-section">
+            <h2 style="color: #a344cc">Local Market & Crafts</h2>
+            <div class="shop-highlight">
+                <img id="market-slider" src="market.jpg" alt="Market" />
+                <div class="market-content">
+                    <p>Discover vibrant handicrafts, local foods, and souvenirs in Sikkim’s traditional markets.Some
+                        famous sikkim
+                        markets are listed below:
+                    </p>
+                    <ol class="market-list">
+                        <li>MG Marg (Gangtok)</li>
+                        <li>Lal Bazaar (Gangtok) </li>
+                        <li>Lachen Market</li>
+                        <li>Geyzing Market</li>
+                        <li>Kheunpheling Carpet Centre</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Begin Your Journey -->
+        <section class="journey-section">
+
+            <h2>To Begin Your Journey</h2>
+            <ul class="location-list">
+                <li>Gangtok</li>
+                <li>Pelling</li>
+                <li>Lachung</li>
+                <li>Nathula Pass</li>
+                <li>Ravangla</li>
+            </ul>
+
+        </section>
+
+        <!-- Travel Itineraries -->
+        <section class="travel-section">
+            <div class="travel-content">
+                <div class="travel-itinerary">
+                    <p class="section-title">Travel Itineraries</p>
+                    <p class="section-desc">
+                        Start your unforgettable and easy journey in Sikkim with these expert-crafted options.
+                    </p>
+                    <ul>
+                        <div class="list-row">
+                            <li><i class="fa-solid fa-plane-circle-check"></i>Flights</li>
+                            <li><i class="fa-solid fa-train"></i>Trains</li>
+                        </div>
+                        <div class="list-row">
+                            <li><i class="fa-solid fa-bus"></i>Buses</li>
+                            <li><i class="fa-solid fa-car"></i>Rent a Car</li>
+                        </div>
+                        <div class="list-row">
+                            <li><i class="fa-solid fa-bed"></i>Hotels</li>
+                            <li><i class="fa-solid fa-suitcase"></i>packages</li>
+                        </div>
+                    </ul>
+                </div>
+                <div class="travel-images">
+                    <img src="train.png" class="transport-img" />
+                    <img src="flight.png" class="transport-img" />
+                    <img src="bus.png" class="transport-img" />
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Plan Your Stay -->
+        <section class="stay-section">
+            <h2 style="color: yellow;">Plan your stay with us</h2>
+            <div class="stay-grid">
+                <div class="hotel" style="width: 300px;">
+                    <img src="hotel.png" />
+                    <h3>Govt. Restroom</h3>
+                    <p>Founded 1740s · Kagyu lineage</p>
+                </div>
+                <div class="hotel" style="width: 300px;">
+                    <img src="homestay.png" />
+                    <h3>Home Stay</h3>
+                    <p>Founded 1705 · Nyingma lineage</p>
+                </div>
+                <div class="hotel" style="width: 300px;">
+                    <img src="hostel.png" />
+                    <h3>Hostels</h3>
+                    <p>Founded 1701 · Mindroling lineage</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="contact-info">
+            <p><strong>Registered Office:</strong> <br />
+                Tourism Department, Gangtok, Sikkim - 737101 <br />
+                <strong>Tel:</strong> 03592-xxxxxx <br />
+                <strong>Email:</strong> info@sikkimtourism.com
+            </p>
+        </div>
+    </footer>
+</body>
+<script src="project.js"></script>
+
+</html>

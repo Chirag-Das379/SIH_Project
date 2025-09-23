@@ -1,0 +1,386 @@
+body {
+   font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #fcf7ee;
+  color: #3c2a1e; 
+}
+.navbar {
+    top: 0;
+    left: 0;
+    width: 100%; 
+    z-index: 999; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background: #fff2e5;
+    box-shadow: 0 2px 6px #0001;
+    position: fixed;
+    background-image: url('nav.png');
+    background-size: cover;      
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.navbar-left {
+    display: flex;
+    align-items: center;
+}
+.logo {
+    height: 40px; /* Adjust logo size */
+    margin-right: 12px;
+}
+.site-title {
+    font-weight: bold;
+    font-size: 1.35rem;
+    letter-spacing: 2px;
+    color: #ffea70;
+}
+.navbar-right .nav-item {
+    background: #f6e5d7; /* dim color matching site background */
+    color: #a13d18;
+    border-radius: 8px;
+    margin: 0 12px;
+    font-weight: bold;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+.navbar-right .active{
+    background: #a13d18; /* red for active item */
+    color: #fff;
+}
+.navbar-right .nav-item:hover {
+    background: #a13d18;
+    color: #fff;
+}
+/****Button section****/
+.button-row {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;      
+  justify-content: center;  
+  align-items: center;     
+}
+.button-pill {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border:none;
+    padding: 14px 20px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #543510;
+    margin: 10px 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 16px #a13d1850;
+}
+
+.button-pill img {
+    width: 40px;
+    height: 40px;
+    display: block;
+    margin-right: 0;
+    margin-bottom: 8px;
+}
+
+.button-pill.icon-flora, .button-pill.icon-cuisine {
+    background: #fff4e6;
+    color: #b26a11;
+}
+.button-pill.icon-heritage, .button-pill.icon-niche {
+    background: #cc9966;
+    color: #5a2a00;
+}
+.button-pill.icon-religious {
+    background: #d6a65a;
+    color: #4f2912;
+}
+.button-pill.icon-adventure {
+    background: #eba43c;
+    color: #502b0f;
+}
+
+.button-pill:hover {
+    filter: brightness(1.1);
+}
+/****Hero-Section******/
+.hero {
+  width: 100vw;     
+  max-width: 100vw; 
+  margin: 0;
+  border-radius: 0; 
+  overflow: hidden;
+  position: relative;
+}
+.slide {
+  display: none;
+  position: relative;
+}
+.slide.active {
+  display: block;
+}
+.slide img {
+  width: 100vw;        
+  min-width: 100vw;    
+  height: auto;        
+  object-fit: cover;
+  display: block;
+}
+.slide-info {
+  position: absolute;
+  bottom: 32px;
+  right: 32px;
+  transform: translateX(-50%);
+  background: rgba(40, 30, 20, 0.6);
+  padding: 6px 6px;
+  border-radius: 12px;
+  color: #fffde5;
+  text-align: center;
+  z-index: 5;
+}
+.arrow {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  font-size: 3rem;
+  color: rgba(252, 158, 51, 0.8);
+  background: rgba(0,0,0,0.3);
+  border: none;
+  border-radius: 50%;
+  width: 54px;
+  height: 54px;
+  cursor: pointer;
+  z-index: 10;
+}
+.arrow:hover {
+  background: rgba(0,0,0,0.6);
+}
+.arrow-left {
+  left: 12px;
+}
+.arrow-right {
+  right: 12px;
+}
+
+.info-box {
+    margin: 20px 0 0 0;
+    border-radius: 8px;
+    background: #fff3;
+    color: #ffeecc;
+    padding: 9px 15px;
+    display: inline-block;
+    font-size: 1rem;
+}
+main {
+    padding: 30px 40px;
+}
+/* Small fixed sidebar buttons container */
+.fixed-sidebar-btns {
+  position: fixed;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  z-index: 1100; /* above main sidebar */
+}
+.sidebar-btn-small {
+  width:30px;
+  height: 40px;
+  padding: 0;
+  font-size: 20px;
+  background-color: #da0000;
+  color: white;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  text-align: center;
+  line-height: 40px;
+  border-radius: 0 5px 5px 0;
+  transition: background-color 0.3s;
+}
+.sidebar-btn-small:hover {
+  background-color: #ecf00c;
+}
+
+/********/
+.trail-cards {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.trail-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px 28px;
+    box-shadow: 0 4px 14px #a13d1820;
+    font-weight: bold;
+    color: #ba6733;
+    cursor: pointer;
+    transition: box-shadow 0.2s;
+    min-width: 160px;
+    text-align: center;
+}
+.trail-card:hover {
+    box-shadow: 0 6px 20px #a13d1840;
+}
+
+/*****About Section/Explore monastery/Travel map/Stay-section****/
+h2, h3 {
+  font-weight: 700;
+  margin-bottom: 18px;
+  display:inline-block;
+  position: relative;
+  padding-bottom: 12px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #f03e08;
+}
+h2::before {                     /* Colorful bars under h2 */
+  content: "";
+  position: absolute;
+  display: block;
+  height: 6px;
+  width: 100%;
+  left: 0;
+  bottom: 0;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #db6034af, #f7b05b);
+  box-shadow: 0 0 8px #f7b05b;
+}
+h3::before {                  /* Colorful bars under h3 */
+  content: "";
+  position: absolute;
+  display: block;
+  height: 4px;
+  width: 100%;
+  left: 0;
+  bottom: 0;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #f7a33c, #da6e34);
+  box-shadow: 0 0 6px #da6e34;
+}
+
+.about-section, .monastery-gallery, .travel-map-section, .stay-section {
+  padding: 30px 3vw;
+  margin-bottom: 36px;
+}
+.about-content {
+  display: flex; gap: 32px; align-items: center;
+}
+.about-img {
+  width: 360px; height: 240px; object-fit: cover; border-radius: 16px;
+}
+.card-grid, .stay-grid {
+  display: flex; gap: 28px; flex-wrap: wrap;
+  justify-content: center;
+}
+
+.monastery-card, .hotel {
+  width: 200px; background: #fff; box-shadow: 0 2px 14px #cfbfa770;
+  padding: 14px; border-radius: 16px; text-align: center;
+}
+.monastery-card img, .hotel img {
+  width: 100%; height: 120px; object-fit: cover; border-radius: 8px;
+}
+.map-img {
+  max-width: 100%; border-radius: 16px; margin: 18px 0;
+}
+/****Shoping****/
+.market-content {
+  display: block; 
+}
+.market-content li{
+    padding-bottom: 10px;
+    font-size: 15px;
+    font-weight: 700;
+}
+.shop-highlight {
+  display: flex; justify-content: space-between; align-items: flex-start;
+}
+.shop-highlight img {
+  width: 600px; height:300px; padding-right:50px; border-radius: 12px;  transition: opacity 0.55s;
+}
+
+
+.location-list {
+    list-style-type: square;
+    padding-left: 20px;
+    margin-bottom: 32px;
+}
+/*****Travel-Itenaries******/
+.travel-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+}
+.section-title{
+    background-color: rgb(243, 94, 44);
+    color: white;
+    font-size: 2em;
+    margin-bottom: 10px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    gap: 8px;
+}
+.travel-itinerary {
+  flex:0.55;
+  height:400px;
+  background-color:white;
+}
+.list-row {
+  display: flex;
+  gap: 100px;
+  margin-bottom: 12px;
+}
+.list-row li {
+  width:200px;
+  height:50px;
+  color:black;
+  background-color: aliceblue;
+  border-radius:30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 1.3em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.18s;
+}
+.list-row li:hover {
+  color: #e94d1a;
+}
+.list-row i{
+  font-size: 24px;
+  color:#0a0236d5
+}
+.travel-images {
+  flex:0.45;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top:30px;
+}
+.transport-img {
+  height:auto;
+  flex:0.4;
+  width: 200px;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(44,30,0,0.09);
+  object-fit: cover;
+}
+
+/******Footer*****/
+footer {
+    background: #fff2e5;
+    padding: 20px 40px;
+    text-align: center;
+    color: #555;
+    font-size: 0.9rem;
+}
